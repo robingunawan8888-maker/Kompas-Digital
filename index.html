@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOMPAS Digital – Pendaftaran Anggota Baru</title>
+<meta name="description" content="Daftar menjadi anggota KOMPAS Digital, organisasi mahasiswa untuk belajar dan berkarya di bidang teknologi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#daftar">Langsung ke formulir</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#beranda" class="brand">KOMPAS<span>Digital</span></a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#tentang">Tentang</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a href="#tujuan">Tujuan</a>
+      <a href="#daftar" class="btn btn-sm">Daftar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="beranda" class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1>Belajar teknologi bersama, bangun karya nyata.</h1>
+      <p class="lead">KOMPAS Digital adalah komunitas mahasiswa lintas program studi yang belajar pemrograman, desain, dan data lewat proyek yang benar-benar dipakai.</p>
+      <div class="cta">
+        <a href="#daftar" class="btn">Daftar jadi anggota</a>
+        <a href="#kegiatan" class="btn btn-ghost">Lihat kegiatan</a>
+      </div>
+    </div>
+    <ul class="stats" aria-label="Ringkasan organisasi">
+      <li><strong>120+</strong> anggota aktif</li>
+      <li><strong>4</strong> divisi belajar</li>
+      <li><strong>15</strong> proyek per tahun</li>
+    </ul>
+  </div>
+</section>
+
+<section id="tentang" class="section">
+  <div class="wrap two">
+    <div>
+      <h2>Profil organisasi</h2>
+      <p>KOMPAS Digital berdiri pada 2019 sebagai wadah mahasiswa yang ingin mengembangkan kemampuan teknologi di luar kelas. Kami terbuka untuk semua program studi, karena proyek digital membutuhkan pemrogram, perancang, penulis, dan pengelola data.</p>
+      <p>Anggota belajar dari mentor alumni, mengerjakan proyek tim, dan tampil di kompetisi tingkat kampus hingga nasional.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Berdiri</dt><dd>2019</dd></div>
+      <div><dt>Pertemuan</dt><dd>Setiap Jumat sore, Gedung Serbaguna Lt. 2</dd></div>
+      <div><dt>Kontak</dt><dd>kompasdigital@kampus.ac.id</dd></div>
+      <div><dt>Pembina</dt><dd>Dosen Program Studi Informatika</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="kegiatan" class="section alt">
+  <div class="wrap">
+    <h2>Kegiatan kami</h2>
+    <div class="grid">
+      <article class="card"><h3>Kelas Mingguan</h3><p>Sesi belajar web, aplikasi mobile, desain antarmuka, dan analisis data bersama mentor.</p></article>
+      <article class="card"><h3>Proyek Kolaborasi</h3><p>Membuat aplikasi untuk kebutuhan kampus dan UMKM sekitar, dari ide sampai rilis.</p></article>
+      <article class="card"><h3>Hackathon Internal</h3><p>Lomba 24 jam setiap semester untuk mencoba ide baru dalam tim lintas divisi.</p></article>
+      <article class="card"><h3>Seminar &amp; Kunjungan Industri</h3><p>Bertemu praktisi, mengenal dunia kerja, dan membangun jejaring sejak dini.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="tujuan" class="section">
+  <div class="wrap">
+    <h2>Tujuan organisasi</h2>
+    <ol class="goals">
+      <li>Meningkatkan keterampilan teknologi anggota melalui praktik langsung.</li>
+      <li>Menghasilkan karya digital yang bermanfaat bagi kampus dan masyarakat.</li>
+      <li>Membangun budaya berbagi ilmu antar angkatan dan program studi.</li>
+      <li>Menyiapkan anggota menghadapi kompetisi dan dunia kerja.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="daftar" class="section alt">
+  <div class="wrap form-wrap">
+    <div>
+      <h2>Formulir pendaftaran</h2>
+      <p>Isi data berikut. Pengurus akan menghubungi lewat email dalam 3 hari kerja. Semua kolom wajib diisi.</p>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <form id="form" novalidate>
+      <div class="field">
+        <label for="nama">Nama lengkap</label>
+        <input id="nama" name="nama" type="text" autocomplete="name" required>
+        <small class="err" id="err-nama"></small>
+      </div>
+      <div class="field">
+        <label for="nim">NIM</label>
+        <input id="nim" name="nim" type="text" inputmode="numeric" placeholder="Contoh: 2410512001" required>
+        <small class="err" id="err-nim"></small>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+        <small class="err" id="err-email"></small>
+      </div>
+      <div class="field">
+        <label for="prodi">Program studi</label>
+        <select id="prodi" name="prodi" required>
+          <option value="">Pilih program studi</option>
+          <option>Informatika</option>
+          <option>Sistem Informasi</option>
+          <option>Teknik Elektro</option>
+          <option>Desain Komunikasi Visual</option>
+          <option>Manajemen</option>
+          <option>Akuntansi</option>
+          <option>Lainnya</option>
+        </select>
+        <small class="err" id="err-prodi"></small>
+      </div>
+      <div class="field">
+        <label for="alasan">Alasan bergabung</label>
+        <textarea id="alasan" name="alasan" rows="4" maxlength="300" required></textarea>
+        <div class="row"><small class="err" id="err-alasan"></small><small id="chars" class="muted">0/300</small></div>
+      </div>
+      <div class="actions">
+        <button type="submit" class="btn">Kirim pendaftaran</button>
+        <button type="reset" class="btn btn-ghost" id="reset">Kosongkan</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">© 2026 KOMPAS Digital · Proyek akhir mata kuliah Pemrograman Web</div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="modal-box">
+    <h3 id="m-title">Pendaftaran berhasil</h3>
+    <p id="m-text"></p>
+    <button class="btn" id="m-close">Tutup</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
